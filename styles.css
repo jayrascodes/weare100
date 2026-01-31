@@ -1,0 +1,142 @@
+/*
+ * ONE HUNDRED, LLC - Corporate Stylesheet
+ * weare100.team
+ *
+ * BRAND COLORS - UPDATE THESE WHEN APPROVED
+ * Just change the values below and the whole site updates!
+ */
+
+:root {
+    /* ============================================
+       BRAND COLORS - EDIT THESE FOR BRAND UPDATE
+       ============================================ */
+    --color-bg: #000000;           /* Background color */
+    --color-text: #00ff00;         /* Main text color */
+    --color-accent: #ffffff;       /* Accent/highlight color */
+    --color-border: #00ff00;       /* Border color */
+
+    /* ============================================
+       TYPOGRAPHY - EDIT FOR FONT CHANGES
+       ============================================ */
+    --font-main: "Courier New", Courier, monospace;
+    --font-size-base: 16px;
+    --font-size-large: 24px;
+    --font-size-logo: 10px;
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: var(--font-size-base);
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    padding: 2rem;
+    max-width: 80ch;
+    margin: 0 auto;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px dashed var(--color-border);
+}
+
+.logo {
+    font-size: var(--font-size-logo);
+    line-height: 1.1;
+    color: var(--color-accent);
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: var(--font-size-large);
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    color: var(--color-accent);
+}
+
+.tagline {
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+section {
+    padding: 1rem 0;
+}
+
+h2 {
+    font-size: var(--font-size-base);
+    font-weight: normal;
+    margin-bottom: 1rem;
+    color: var(--color-accent);
+}
+
+.border-box {
+    padding: 0;
+}
+
+.border-box p {
+    margin: 0;
+    white-space: pre;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+footer {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px dashed var(--color-border);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ============================================
+   RESPONSIVE - KEEP IT SIMPLE
+   ============================================ */
+
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    .logo {
+        font-size: 8px;
+    }
+
+    .border-box p {
+        font-size: 14px;
+    }
+}
